@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+.main-font {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(243, 243, 243);
+}
+p{
+  padding-left: 20px ; 
+  padding-right: 20px;
+}
+.qdiv {
+  margin-bottom: 50px;
+  margin-left: 20px;
+  text-align: left;
+}
+
+
+
+.qpageheader {
+    text-align: center;
+}
+
+
+#trial-container .jspsych-btn {
+  display: none;
+  margin: 20px auto 0 auto;
+}
+
+button, jspsych-btn, input[type="submit"] {
+  display: block;
+  margin: 0 auto;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 20px;
+  background-color:cadetblue;
+  border: none;
+  color: whitesmoke;
+  white-space: nowrap; 
+  cursor: pointer;
+}
+
+textarea {
+  width: 100%;
+  height: 200px;
+  font-size: 24px;
+  padding: 10px;
+  box-sizing: border-box; /* Ensures padding is included in width */
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.jspsych-content-wrapper
+{
+  min-height: 100vh; /* Ensures content fills the viewport */
+}
+
+.jspsych-content {
+  max-width: 800px;
+  margin: auto;
+  font-size: 22px;
+  line-height: 1.5;
+  align-content: center;
+  min-height: 90vh;
+}
+
+
+
+/* ✅ Overall container: vertical layout for top and bottom sections */
+#trial-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Full viewport height */
+  
+}
+
+/* trial-top: now a vertical stack (image on top, characters+button below) */
+.trial-top {
+  flex: 0 0 60%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+}
+
+.characters-and-audio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.character-row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;  /* your preferred spacing */
+}
+
+
+.char-img {
+  width: 80px;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+.voice-icon {
+  top: 0;
+  right: 0;
+  width: 48px;
+  display: block; /* or display: none when you're ready */
+  /* display: none; */
+}
+
+.trial-image-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+
+.character.reverse {
+  flex-direction: row-reverse; /* flip image/icon order for char2 */
+}
+
+
+.character {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.trial-image {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 40vh;
+}
+
+#play-audio-button {
+  margin-top: 10px;
+  align-self: center; /* Ensure button stays centered */
+}
+
+
+@media (max-width: 700px) {
+  button {
+    width: 100%;
+    margin-bottom: 0;
+    font-size: 20px;
+  }
+  .jspsych-content {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+}

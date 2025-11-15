@@ -1,0 +1,100 @@
+
+.trial-bottom {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  justify-content: flex-start;
+  align-items: center;
+  visibility: hidden;
+}
+#drop-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center; 
+}
+/* Drop Container */   
+.static-word-container, .drop-zone-container {
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  gap: 15px;
+  flex-wrap: wrap; 
+  width: 100%;
+  margin: 0 auto; 
+  margin-bottom: 5px;
+}
+
+
+/* Static Word */   
+.static-word {
+  display: inline-flex; 
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  white-space: nowrap; 
+  flex-grow: 0; 
+  flex-shrink: 0; 
+  min-width: 50px; 
+}
+
+ /* Drop Zone */    
+ .drop-zone {
+  width: 30%;
+  height: 60px; 
+  display: inline-flex;
+  justify-content: center; 
+  align-items: center;
+  border-bottom: 3px solid black; 
+  overflow: hidden; 
+  white-space: nowrap; 
+}
+
+
+/* Word Bank */   
+#word-bank {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px; /* Space between words */
+  margin-top: 20px;
+  }
+
+
+/* Draggable Word */   
+.draggable-word {
+  display: inline-block; 
+  padding: 3px 15px; 
+  height: auto;  
+  text-align: center;
+  border: 2px solid rgb(104, 104, 104);
+  border-bottom-width: 4px;
+  background-color: transparent;
+  cursor: grab;
+  white-space: nowrap;  
+  border-radius: 5px;  
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+
+@media (max-width: 700px) {
+  .draggable-word {
+    font-size: 18px;
+    padding: 3px 5px; 
+  }
+}
+
+
+
+
+
+
+
+
+
+

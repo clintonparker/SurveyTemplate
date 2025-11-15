@@ -1,0 +1,65 @@
+.jspsych-survey-multi-choice-text
+{
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.jspsych-survey-multi-choice-question, .jspsych-survey-multi-choice-preamble, .jspsych-survey-html-form-preamble{
+    padding: 10px;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+.jspsych-survey-multi-choice
+{
+    width: 400px;
+    max-width: 100%;
+}
+
+label.jspsych-survey-multi-choice-text
+{
+    font-size: 18px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+
+label.jspsych-survey-multi-choice-text > span {
+    display: none;
+}
+
+input[type="radio"] {
+    
+    width: 20px;
+    height: 20px;
+    accent-color: #0078d4; /* Optional: change knob color */
+}
+form {
+  display: block;
+}
+
+
+.qlabel {
+    margin-bottom: 5px;
+    font-size: 22px;
+}
+
+.qselect, .dropdown {
+    font-size: 18px;
+    padding: 5px;
+}
+
+select, input {
+    margin: 5px auto;
+}
+
+
+
+#accent-region {
+  width: 100%;
+}
+
+#accent-characteristics {
+  width: 100%;
+}
+
