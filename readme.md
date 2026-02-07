@@ -10,7 +10,7 @@ In this template you can create a trials where users can listen to the dialogue,
 
 ## How to launch?
 
-* The website is using a ES6 import/export modules. It means that it may not launch properly without a webserver. I suggest you to download **python** if you don't have one, and run the following command to launch the webserver in console/terminal: `python -m http.server 8000`. Then open the browser and type `localhost:8000` There you will observe your website runned locally
+* The website is using a ES6 import/export modules. It means that it may not launch properly without a webserver. I suggest you to download **python** if you don't have one, and run the following command to launch the webserver in console/terminal: `python -m http.server 8000`. Then open the browser and type [localhost:8000](http://localhost:8000) There you will observe your website runned locally
 
 ## How to update assets for trials?
 
