@@ -27,4 +27,4 @@ For example:
 
 It means that `assets/trials/img/trial/3.png` and `assets/trials/text/trial.js` config with ID 3 are all related. 
 
-Keep ID unique.
+Keep trials ID unique.
